@@ -10,7 +10,7 @@
 
 ### About Me
 
-Cybersecurity Enthusiast
+Cybersecurity RedTeaming at Defenxor | Part of CTI Group
 
 🌱 &nbsp;currently learning **Red Teaming • Active Directory • C &amp; BashScript**  
 🌐 &nbsp;looking for help with **Advanced RedTeaming &amp; Exploit Development**  
