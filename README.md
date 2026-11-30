@@ -40,7 +40,7 @@ Cybersecurity RedTeaming at Defenxor | Part of CTI Group
 ### 🔗 Connect With Me
 
 <p align="left">
-  <a href="https://linkedin.com/in/linkedin.com/in/wakamiya-naufal-03a39639b/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://linkedin.com/in/linkedin.com/in/wakamiya-naufal"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://darthwakamiya.github.io/Portfolio/"><img src="https://img.shields.io/badge/Portfolio-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
 </p>
 
