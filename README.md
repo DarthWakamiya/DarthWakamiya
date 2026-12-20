@@ -44,6 +44,8 @@ Cybersecurity RedTeaming at Defenxor | Part of CTI Group
   <a href="https://darthwakamiya.github.io/Portfolio/"><img src="https://img.shields.io/badge/Portfolio-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
 </p>
 
+[![zeenyoo on Hack The Box](https://erebus.systems/tools/htb/badge/zeenyoo.svg)](https://erebus.systems/tools/htb?u=zeenyoo)
+
 ### 📊 GitHub Stats
 
 <p align="center">
