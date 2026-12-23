@@ -12,10 +12,7 @@
 
 Cybersecurity RedTeaming at Defenxor | Part of CTI Group
 
-🌱 &nbsp;currently learning **Red Teaming • Active Directory • Windows Forensics • C &amp; BashScript**  
-🌐 &nbsp;looking for help with **Advanced RedTeaming &amp; Exploit Development**  
-💬 &nbsp;Ask me about **IT Stuff**  
-⚡ &nbsp;Fun fact: **I larp, I Obsessed, I Learn**
+Currently Learning **Red Teaming • Active Directory • Windows Forensics • C &amp; BashScript**
 
 ### 🛠️ Tech Stack
 
